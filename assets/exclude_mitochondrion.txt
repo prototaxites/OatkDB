@@ -1,0 +1,6 @@
+# Genes excluded from mitochondrion databases.
+# One canonical gene name per line (after alias conversion), matched case-insensitively.
+# These are plastid genes in land plants, so they should not be used as mitochondrial markers.
+atpA
+matK
+tatC

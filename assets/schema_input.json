@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OatkDB input",
+  "description": "Schema for the taxa JSON file provided with --input. One entry per database.",
+  "type": "array",
+  "minItems": 1,
+  "uniqueEntries": ["taxname", "organelle"],
+  "items": {
+    "type": "object",
+    "properties": {
+      "taxname": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._-]+$",
+        "meta": ["taxname"],
+        "description": "Taxon name used to build the database name <taxname>_mito or <taxname>_pltd"
+      },
+      "taxid": {
+        "type": "integer",
+        "minimum": 1,
+        "meta": ["taxid"],
+        "description": "NCBI taxonomy ID used to search for references"
+      },
+      "organelle": {
+        "type": "string",
+        "enum": ["mitochondrion", "plastid", "chloroplast"],
+        "meta": ["organelle"],
+        "description": "Organelle to search NCBI for. chloroplast is searched separately from plastid but writes to the same _pltd database."
+      },
+      "code": {
+        "type": "integer",
+        "meta": ["code"],
+        "description": "NCBI genetic code (translation table) used for this database"
+      }
+    },
+    "required": ["taxname", "taxid", "organelle", "code"],
+    "additionalProperties": false
+  }
+}

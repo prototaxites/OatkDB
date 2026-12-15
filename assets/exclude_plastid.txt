@@ -1,0 +1,4 @@
+# Genes excluded from plastid and chloroplast databases.
+# One canonical gene name per line (after alias conversion), matched case-insensitively.
+# Nothing is excluded yet. The names in the old curation note are typos or synonyms of genes that
+# should be kept, so they are mapped in alias_plastid.txt rather than excluded here.

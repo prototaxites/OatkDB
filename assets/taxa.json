@@ -1,0 +1,332 @@
+[
+  {
+    "taxname": "chlorophyta",
+    "taxid": 3041,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "chlorophyta",
+    "taxid": 3041,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "haptophyta",
+    "taxid": 2830,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "haptophyta",
+    "taxid": 2830,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "ochrophyta",
+    "taxid": 2696291,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "ochrophyta",
+    "taxid": 2696291,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "phaeophyceae",
+    "taxid": 2870,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "phaeophyceae",
+    "taxid": 2870,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "rhodophyta",
+    "taxid": 2763,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "rhodophyta",
+    "taxid": 2763,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "suessiales",
+    "taxid": 89954,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "suessiales",
+    "taxid": 89954,
+    "organelle": "chloroplast",
+    "code": "11"
+  },
+  {
+    "taxname": "bryophyta",
+    "taxid": 3208,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "bryophyta",
+    "taxid": 3208,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "marchantiophyta",
+    "taxid": 3195,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "marchantiophyta",
+    "taxid": 3195,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "anthoceratophyta",
+    "taxid": 13809,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "anthoceratophyta",
+    "taxid": 13809,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "polypodiopsida",
+    "taxid": 241806,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "polypodiopsida",
+    "taxid": 241806,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "acrogymnospermae",
+    "taxid": 1437180,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "acrogymnospermae",
+    "taxid": 1437180,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "magnoliopsida",
+    "taxid": 3398,
+    "organelle": "mitochondrion",
+    "code": 1
+  },
+  {
+    "taxname": "magnoliopsida",
+    "taxid": 3398,
+    "organelle": "chloroplast",
+    "code": 11
+  },
+  {
+    "taxname": "annelida",
+    "taxid": 6340,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "anthozoa",
+    "taxid": 6101,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "araneae",
+    "taxid": 6893,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "bryozoa",
+    "taxid": 10205,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "ctenophora",
+    "taxid": 10197,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "cubozoa",
+    "taxid": 6137,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "hydrozoa",
+    "taxid": 6074,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "hymenoptera",
+    "taxid": 7399,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "insecta",
+    "taxid": 50557,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "mollusca",
+    "taxid": 6447,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "myxozoa",
+    "taxid": 35581,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "nematoda",
+    "taxid": 6231,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "platyhelminthes",
+    "taxid": 6157,
+    "organelle": "mitochondrion",
+    "code": "9"
+  },
+  {
+    "taxname": "porifera",
+    "taxid": 6040,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "rotifera",
+    "taxid": 10190,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "scyphozoa",
+    "taxid": 6142,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "tardigrada",
+    "taxid": 42241,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "tunicata",
+    "taxid": 7712,
+    "organelle": "mitochondrion",
+    "code": "5"
+  },
+  {
+    "taxname": "actinopterygii",
+    "taxid": 7898,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "amphibia",
+    "taxid": 8292,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "aves",
+    "taxid": 8782,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "lepidosauria",
+    "taxid": 8504,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "mammalia",
+    "taxid": 40674,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "serpentes",
+    "taxid": 8570,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "testudines",
+    "taxid": 8459,
+    "organelle": "mitochondrion",
+    "code": "2"
+  },
+  {
+    "taxname": "amoebozoa",
+    "taxid": 554915,
+    "organelle": "mitochondrion",
+    "code": "1"
+  },
+  {
+    "taxname": "apicomplexa",
+    "taxid": 5794,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "apicomplexa",
+    "taxid": 5794,
+    "organelle": "plastid",
+    "code": "11"
+  },
+  {
+    "taxname": "ciliophora",
+    "taxid": 5878,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "dikarya",
+    "taxid": 451864,
+    "organelle": "mitochondrion",
+    "code": "4"
+  },
+  {
+    "taxname": "oomycota",
+    "taxid": 4762,
+    "organelle": "mitochondrion",
+    "code": "1"
+  }
+]

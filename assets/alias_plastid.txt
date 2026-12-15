@@ -1,0 +1,29 @@
+# Plastid gene aliases (used for plastid and chloroplast records; see alias_plastid in nextflow.config)
+# Format: canonical_name  regex. Lines starting with "#" are skipped.
+# Typo rules are case-sensitive (no character classes) so they don't collide with real genes such as psaL.
+
+psaI      ^[Pp][Ss][Aa][Ii]$
+psaI      ^psal$
+psbH      ^[Pp][Ss][Bb][Hh]$
+psbH      ^pbsH$
+psbZ      ^[Pp][Ss][Bb][Zz]$
+psbZ      ^[Yy][Cc][Ff]9$
+psbZ      ^pdbZ$
+psbZ      ^[Ll][Hh][Bb][Aa]$
+psb30     ^[Pp][Ss][Bb]30$
+psb30     ^[Yy][Cc][Ff]12$
+psbN      ^[Pp][Bb][Ff]1$
+petN      ^[Pp][Ee][Tt][Nn]$
+petN      ^[Yy][Cc][Ff]6$
+ccsA      ^[Yy][Cc][Ff]5$
+atpA      ^[Aa][Tt][Pp][Aa]$
+matK      ^[Mm][Aa][Tt][Kk]$
+tatC      ^[Tt][Aa][Tt][Cc]$
+clpP      ^[Cc][Ll][Pp][Pp][0-9]?$
+ndh(1)    ^[Nn][Aa]?[Dd][Hh]?([a-zA-Z]{1})$
+
+# pafI/pafII are alternative names for ycf3/ycf4 (UniProt: "Photosystem I assembly protein Ycf3/Ycf4").
+ycf3      ^[Pp][Aa][Ff][Ii]$
+ycf4      ^[Pp][Aa][Ff][Ii][Ii]$
+
+# lhbA, pbf1 and ycf5 are synonyms of psbZ, psbN and ccsA (UniProt: e.g. "psbZ lhbA", "pbf1 psbN", "ccsA ycf5").
