@@ -1,5 +1,6 @@
 process SEARCH_ACCESSIONS {
     label 'ncbi'
+    secret secrets.NCBI_API_KEY ? "NCBI_API_KEY" : ""
 
     input:
     val meta
