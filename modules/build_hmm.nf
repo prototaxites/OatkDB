@@ -1,12 +1,28 @@
+nextflow.enable.types = true
+
 process BUILD_HMM {
+    tag "${id}.${gene}"
+
     input:
-    tuple val(meta), path(maf)
+    record(
+        id: String,
+        type: String,
+        gene: String,
+        maf: Path
+    )
 
     output:
-    tuple val(meta), path("${meta.type}.${meta.gene}.hmm")
+    record(
+        id: id,
+        hmm: file("${type}.${gene}.hmm")
+    )
 
     script:
     """
-    hmmbuild --dna -n ${meta.gene} ${meta.type}.${meta.gene}.hmm ${maf} > /dev/null
+    hmmbuild \\
+        --dna \\
+        -n ${gene} \\
+        ${type}.${gene}.hmm \\
+        ${maf} > /dev/null
     """
 }

@@ -1,13 +1,27 @@
+nextflow.enable.types = true
+
 process BUILD_DB {
+    tag id
+
     input:
-    tuple val(db), path(hmms)
+    record(
+        id: String,
+        hmms: Bag<Path>
+    )
 
     output:
-    tuple val(db), path("${db}.fam"), emit: fam
-    path "${db}.summary", emit: summary
+    record(
+        id: id,
+        fam: file("${id}.fam"),
+        summary: file("${id}.summary")
+    )
 
     script:
     """
-    build_db.py --fam ${db}.fam --summary ${db}.summary --min_seq ${params.min_seq} ${hmms}
+    build_db.py \\
+        --fam ${id}.fam \\
+        --summary ${id}.summary \\
+        --min_seq ${params.min_seq} \\
+        ${hmms.join(' ')}
     """
 }

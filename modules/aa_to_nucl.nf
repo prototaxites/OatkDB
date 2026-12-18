@@ -1,12 +1,27 @@
+nextflow.enable.types = true
+
 process AA_TO_NUCL {
+    tag "${id}.${gene}"
+
     input:
-    tuple val(meta), path(maf)
+    record(
+        id: String,
+        code: String,
+        type: String,
+        gene: String,
+        maf: Path
+    )
 
     output:
-    tuple val(meta), path('nucl.maf')
+    record(
+        id: id,
+        type: type,
+        gene: gene,
+        maf: file('nucl.maf')
+    )
 
     script:
     """
-    aa2nucl.py --codon_table_id ${meta.code} ${maf} nucl.maf
+    aa2nucl.py --codon_table_id ${code} ${maf} nucl.maf
     """
 }

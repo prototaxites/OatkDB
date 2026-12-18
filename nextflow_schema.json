@@ -1,0 +1,118 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com///nextflow_schema.json",
+    "title": " pipeline parameters",
+    "description": "",
+    "type": "object",
+    "$defs": {
+        "input_output_options": {
+            "title": "Input/output options",
+            "type": "object",
+            "fa_icon": "fas fa-terminal",
+            "description": "Define where the pipeline should find input data and save output data.",
+            "required": ["input"],
+            "properties": {
+                "input": {
+                    "type": "string",
+                    "format": "file-path",
+                    "exists": true,
+                    "schema": "assets/schema_input.json",
+                    "mimetype": "text/csv",
+                    "pattern": "^\\S+\\.json$",
+                    "description": "JSON file describing the taxa and organelles to build databases for.",
+                    "help_text": "You will need to create a design file with information about the samples in your experiment before running the pipeline. Use this parameter to specify its location. It has to be a comma-separated file with 3 columns, and a header row.",
+                    "fa_icon": "fas fa-file-csv",
+                    "default": "${projectDir}/assets/taxa.json"
+                }
+            }
+        },
+        "database": {
+            "title": "Database options",
+            "type": "object",
+            "description": "Options affecting the contents of databases",
+            "default": "",
+            "properties": {
+                "max_ref": {
+                    "type": "integer",
+                    "default": 1000000,
+                    "description": "Maximum number of NCBI reference sequences to download (default INF)."
+                },
+                "min_seq": {
+                    "type": "integer",
+                    "default": 5,
+                    "description": "Minimum number of sequences to keep a gene (default 5)."
+                },
+                "max_seq": {
+                    "type": "integer",
+                    "default": 10000,
+                    "description": "Maximum number of sequences to use for HMM (default 10000)."
+                },
+                "no_trna": {
+                    "type": "boolean",
+                    "description": "Do not build HMM profiles for tRNA genes."
+                },
+                "no_rrna": {
+                    "type": "boolean",
+                    "description": "Do not build HMM profiles for rRNA genes."
+                },
+                "include_orf": {
+                    "type": "boolean",
+                    "description": "Include open reading frames."
+                },
+                "protein": {
+                    "type": "boolean",
+                    "description": "Use protein instead of nucleotide sequence alignment for coding genes."
+                },
+                "alias_mitochondrion": {
+                    "type": "string",
+                    "default": "${projectDir}/assets/alias_mitochondrion.txt",
+                    "description": "Gene name alias table for mitochondrion records"
+                },
+                "alias_plastid": {
+                    "type": "string",
+                    "default": "${projectDir}/assets/alias_plastid.txt",
+                    "description": "Gene name alias table for plastid and chloroplast records"
+                },
+                "exclude_mitochondrion": {
+                    "type": "string",
+                    "default": "${projectDir}/assets/exclude_mitochondrion.txt",
+                    "description": "Canonical gene names dropped from mitochondrion records"
+                },
+                "exclude_plastid": {
+                    "type": "string",
+                    "default": "${projectDir}/assets/exclude_plastid.txt",
+                    "description": "Canonical gene names dropped from plastid and chloroplast records"
+                }
+            }
+        },
+        "ncbi": {
+            "title": "NCBI API options",
+            "type": "object",
+            "description": "Options affecting the use of the NCBI API for downloading sequences.",
+            "default": "",
+            "properties": {
+                "ncbi_jobs": {
+                    "type": "integer",
+                    "default": 3,
+                    "description": "Maximum number of simultaneous NCBI jobs."
+                },
+                "ncbi_delay": {
+                    "type": "integer",
+                    "default": 1,
+                    "description": "Minimum seconds between NCBI request starts"
+                }
+            }
+        }
+    },
+    "allOf": [
+        {
+            "$ref": "#/$defs/input_output_options"
+        },
+        {
+            "$ref": "#/$defs/database"
+        },
+        {
+            "$ref": "#/$defs/ncbi"
+        }
+    ]
+}

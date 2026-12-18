@@ -1,10 +1,19 @@
+nextflow.enable.types = true
+
 process HMMPRESS {
+    tag id
+
     input:
-    tuple val(db), path(fam)
+    record(
+        id: String,
+        fam: Path
+    )
 
     output:
-    path "${db}.fam", emit: fam
-    path "${db}.fam.h3*", emit: index
+    record(
+        id: id,
+        index: files("${id}.fam.h3*")
+    )
 
     script:
     """

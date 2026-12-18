@@ -1,11 +1,25 @@
+nextflow.enable.types = true
+
 process FETCH_GENBANK {
     label 'ncbi'
+    secret secrets.NCBI_API_KEY ? ["NCBI_API_KEY"] : []
+    tag id
 
     input:
-    tuple val(meta), path(accessions)
+    record(
+        id: String,
+        organelle: String,
+        code: String,
+        accessions: Path
+    )
 
     output:
-    tuple val(meta), path('records.gb')
+    record(
+        id: id,
+        organelle: organelle,
+        code: code,
+        genbank: file('records.gb')
+    )
 
     script:
     """

@@ -1,17 +1,34 @@
+nextflow.enable.types = true
+
 process SEARCH_ACCESSIONS {
     label 'ncbi'
-    secret secrets.NCBI_API_KEY ? "NCBI_API_KEY" : ""
+    secret secrets.NCBI_API_KEY ? ["NCBI_API_KEY"] : []
+    tag id
 
     input:
-    val meta
+    record(
+        id: String,
+        taxid: String,
+        organelle: String,
+        code: String
+    )
 
     output:
-    tuple val(meta), path('accessions.txt')
+    record(
+        id: id,
+        organelle: organelle,
+        code: code,
+        accessions: file("accessions.txt")
+    )
 
     script:
     """
-    set -o pipefail
-    esearch -db nuccore -query "txid${meta.taxid} [Organism] AND ${meta.organelle} [Filter]" \\
-        | efetch -format acc -chunk 10000 > accessions.txt
+    esearch \\
+        -db nuccore \\
+        -query "txid${taxid} [Organism] AND ${organelle} [Filter]" |\\
+    efetch \\
+        -format acc \\
+        -chunk 10000 \\
+        > accessions.txt
     """
 }

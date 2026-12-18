@@ -1,11 +1,25 @@
+nextflow.enable.types = true
+
 process SELECT_REFERENCES {
     label 'ncbi'
+    secret secrets.NCBI_API_KEY ? ["NCBI_API_KEY"] : []
+    tag id
 
     input:
-    tuple val(meta), path(accessions)
+    record(
+        id: String,
+        organelle: String,
+        code: String,
+        accessions: Path
+    )
 
     output:
-    tuple val(meta), path('selected.txt')
+    record(
+        id: id,
+        organelle: organelle,
+        code: code,
+        accessions: file('selected.txt')
+    )
 
     script:
     """

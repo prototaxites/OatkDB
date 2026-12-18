@@ -1,9 +1,22 @@
+nextflow.enable.types = true
+
 process EXTRACT_GENES {
+    tag id
+
     input:
-    tuple val(meta), path(parsed), path(summary)
+    record(
+        id: String,
+        code: String,
+        parsed: Path,
+        summary: Path
+    )
 
     output:
-    tuple val(meta), path('genes')
+    record(
+        id: id,
+        code: code,
+        genes: files('genes/*.fna', optional: true)
+    )
 
     script:
     """

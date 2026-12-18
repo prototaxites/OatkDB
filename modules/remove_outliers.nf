@@ -1,12 +1,30 @@
+nextflow.enable.types = true
+
 process REMOVE_OUTLIERS {
+    tag "${id}-${gene}"
+
     input:
-    tuple val(meta), path(fna)
+    record(
+        id: String,
+        code: String,
+        type: String,
+        gene: String,
+        protein: Boolean,
+        fna: Path
+    )
 
     output:
-    tuple val(meta), path('filtered.fna')
+    record(
+        id: id,
+        code: code,
+        type: type,
+        gene: gene,
+        protein: protein,
+        fna: file('filtered.fna')
+    )
 
     script:
-    def protein_flag = meta.protein ? '--protein' : ''
+    def protein_flag = protein ? '--protein' : ''
     """
     seqclean.py ${fna} filtered.fna \\
         --rm_iqr_outlier \\
